@@ -4,7 +4,7 @@ This is the wiki page for all characters that are in Mages of Gavania.
 
 Note 1: Raw Stat Data does not take into account for any equipment, nor traits.
 
-Note 2: Growth Level determines how fast or slow the stat grows across level 1-99. Stat growths beyond level 99 increase by the change between levels 98 and 99. 
+Note 2: Growth Level determines how fast or slow the stat grows across level 1-99. Stat increments beyond level 99 increase by the change of that stat between levels 98 and 99. Ie: If Dice went from 395 to 400 from leveling up from levels 98 and 99, level 100 and beyond will increase dice by 5 for each level up.
 
 Note 3: Growth Level is a mechanic that determines how the growth of a stat is handled from each level in the level 1-99 range. Growth Level 1 means growth is very fast initially but then slowing down greatly as you get higher level. Growth Level 21 means growth is very slow initially but then speeding up greatly as you get higher level. Growth Level 11 means its a linear growth, which means expect consistent stat increments between each level. 
 
