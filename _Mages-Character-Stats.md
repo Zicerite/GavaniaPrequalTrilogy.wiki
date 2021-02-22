@@ -1,0 +1,38 @@
+### **Top of Page**
+
+This is the wiki page for all characters that are in Mages of Gavania.
+
+Note 1: Raw Stat Data does not take into account for any equipment, nor traits.
+
+Note 2: Growth Level determines how fast or slow the stat grows across level 1-99. Stat growths beyond level 99 increase by the change between levels 98 and 99. 
+
+Note 3: Growth Level is a mechanic that determines how the growth of a stat is handled from each level in the level 1-99 range. Growth Level 1 means growth is very fast initially but then slowing down greatly as you get higher level. Growth Level 21 means growth is very slow initially but then speeding up greatly as you get higher level. Growth Level 11 means its a linear growth, which means expect consistent stat increments between each level. 
+
+***
+
+
+> ### Maryhyme
+
+Basic Data:
+
+* Location: Default
+* Recruitment Level: 1
+* Element Types: None
+
+Raw Stat Data (Min / Max):
+
+* HP: (100 / 2600), Growth Level 11
+* MP: (60 / 900), Growth Level 11
+* Strength: (20 / 300), Growth Level 11
+* Endurance: (20 / 300), Growth Level 11
+* Intelligence: (20 / 300), Growth Level 11
+* Willpower: (20 / 300), Growth Level 11
+* Agility: (115 / 400), Growth Level 11
+* Dice: (50 / 300), Growth Level 11
+
+Trait Data:
+
+* 
+* 
+* 
+
