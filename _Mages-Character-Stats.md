@@ -2,9 +2,11 @@
 
 This is the wiki page for all characters that are in Mages of Gavania.
 
+Note 0: Yes, i know i need to make charts eventually... :/
+
 Note 1: Raw Stat Data does not take into account for any equipment, nor traits.
 
-Note 2: Growth Level determines how fast or slow the stat grows across level 1-99. Stat increments beyond level 99 increase by the change of that stat between levels 98 and 99. Ie: If Dice went from 395 to 400 from leveling up from levels 98 and 99, level 100 and beyond will increase dice by 5 for each level up.
+Note 2: Growth Level determines how fast or slow the stat grows across level 1-99. Stat increments beyond level 99 increase by the change of that stat between levels 98 and 99. Ie: If Dice went from 398 to 400 from leveling up from levels 98 and 99, level 100 and beyond will increase dice by 2 for each level up.
 
 Note 3: Growth Level is a mechanic that determines how the growth of a stat is handled from each level in the level 1-99 range. Growth Level 1 means growth is very fast initially but then slowing down greatly as you get higher level. Growth Level 21 means growth is very slow initially but then speeding up greatly as you get higher level. Growth Level 11 means its a linear growth, which means expect consistent stat increments between each level. 
 
@@ -21,14 +23,30 @@ Basic Data:
 
 Raw Stat Data (Min / Max):
 
-* HP: (100 / 2600), Growth Level 11
-* MP: (60 / 900), Growth Level 11
-* Strength: (20 / 300), Growth Level 11
-* Endurance: (20 / 300), Growth Level 11
-* Intelligence: (20 / 300), Growth Level 11
-* Willpower: (20 / 300), Growth Level 11
-* Agility: (115 / 400), Growth Level 11
-* Dice: (50 / 300), Growth Level 11
+* HP: (100 / 2600)
+  - Growth Level: 11
+  - Level 100+ Growth: 25
+* MP: (60 / 900)
+  - Growth Level: 11
+  - Level 100+ Growth: 8
+* Strength: (20 / 300)
+  - Growth Level: 11
+  - Level 100+ Growth: 2
+* Endurance: (20 / 300)
+  - Growth Level: 11
+  - Level 100+ Growth: 2
+* Intelligence: (20 / 300)
+  - Growth Level: 11
+  - Level 100+ Growth: 2
+* Willpower: (20 / 300)
+  - Growth Level: 11
+  - Level 100+ Growth: 2
+* Agility: (115 / 400)
+  - Growth Level: 11
+  - Level 100+ Growth: 2
+* Dice: (50 / 300)
+  - Growth Level: 11
+  - Level 100+ Growth: 2
 
 Trait Data:
 
