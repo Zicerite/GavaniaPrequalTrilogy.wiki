@@ -2,7 +2,7 @@
 
 This is the wiki page for all characters that are in Mages of Gavania.
 
-Note 0: Yes, i know i need to make charts eventually... :/
+If you'd like to see a spreadsheet of everything here, check [this page here.](https://docs.google.com/spreadsheets/d/10UhtV16Kf14ZvmOnfcehtrqu_tsvVgoxhnEcB95I67o/edit?usp=sharing)
 
 Note 1: Raw Stat Data does not take into account for any equipment, nor traits.
 
