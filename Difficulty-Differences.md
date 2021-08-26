@@ -47,7 +47,7 @@ Each Gavania game has different difficulty modes. While they mostly effect stats
     - Other Effects:
       - Tier 1 enemy rolls are forbidden.
 
-* Chaos Difficulty: (The game is made for those extreme YouTube challenges for those people who are actually good at video games. Do NOT play this if you don't know what you are getting yourself into lmao!)
+* Chaos Difficulty: (The game will be altered for those extreme YouTube challenges for those people who are actually good at video games. Do NOT play this if you don't know what you are getting yourself into lmao!)
     - Battle Effects:
       - Hard Nerfs to stats (Not known yet)
    - Overworld Effects:
