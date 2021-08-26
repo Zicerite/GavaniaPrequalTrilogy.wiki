@@ -2,14 +2,16 @@
 
 Each Gavania game has different difficulty modes. While they mostly effect stats or minor gameplay related stuff, they can also alter gameplay mechanics partially, or even entirely.
 
-THIS IS A WORK IN PROGRESS!!!
+**THIS IS A WORK IN PROGRESS!!!**
+
+**This page will be more and more completed as development goes on. So potentially more gameplay elements will be affected by difficulty, but they aren't known yet!**
 
 ## Gavania Prequel Trilogy:
 
 
 ### Mages of Gavania:
 
-* Story:
+* Story Difficulty: (For those who want to enjoy the story mainly with combat being extremely easy)
     - Battle Effects:
       - 3x Boost to MHP, MMP, STR, END, INT, WIL, AGI, and DICE.
       - +100% Boost to Hit Rate.
@@ -17,3 +19,41 @@ THIS IS A WORK IN PROGRESS!!!
       - 1.3x Boost to EXP
       - Natural Hp Regen: +10%
       - Natural Mp Regen: +10%
+    - Overworld Effects:
+      - A lot more/better resource rolls from Resource Nodes.
+
+* Easy Difficulty: (For those who want an easy time, or those who have never played an RPG before.)
+    - Battle Effects:
+      - 1.5x Boost to MHP, MMP, STR, END, INT, WIL, AGI, and DICE.
+      - +15% Boost to Hit Rate.
+      - +5% Boost to Evasion, Magic Evasion, Crit Rate.
+      - 1.15x Boost to EXP
+      - Natural Hp Regen: +3%
+      - Natural Mp Regen: +5%
+    - Overworld Effects:
+      - Some more/better resource rolls from Resource Nodes.
+
+* Normal Difficulty: (Dev Intended way to play the game.)
+    - Battle Effects:
+      - No Changes.
+    - Overworld Effects:
+      - No Changes.
+
+* Hard Difficulty: (A more difficult way to play the game. Intended for more experienced players.)
+    - Battle Effects:
+      - Nerfs to stats (Not known yet)
+    - Overworld Effects:
+      - Somewhat less/worst resource rolls from Resource Nodes.
+    - Other Effects:
+      - Tier 1 enemy rolls are forbidden.
+
+* Chaos Difficulty: (The game is made for those extreme YouTube challenges for those people who are actually good at video games. Do NOT play this if you don't know what you are getting yourself into lmao!)
+    - Battle Effects:
+      - Hard Nerfs to stats (Not known yet)
+   - Overworld Effects:
+      - Far less/worst resource rolls from Resource Nodes.
+    - Other Effects:
+      - Maryhyme gets more skills right away, mainly evasive/defensive ones.
+      - Starting Equipment is altered.
+      - Tier 1 enemy rolls are forbidden.
+      - Tier 2 enemy rolls are forbidden.
