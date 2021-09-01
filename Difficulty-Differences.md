@@ -51,7 +51,13 @@ Each Gavania game has different difficulty modes. While they mostly effect stats
 
 * Chaos Difficulty: (The game will be altered for those extreme YouTube challenges for those people who are actually good at video games. Do NOT play this if you don't know what you are getting yourself into lmao!)
     - Battle Effects:
-      - Hard Nerfs to stats (Not known yet)
+      - 0.7x multiplier to MHP.
+      - 0.8x multiplier to STR, INT, END, WIL.
+      - -20% nerf to Evasion Rate, Magic Evasion, Critical Rate.
+      - 1.1x cost to all MP costing skills.
+      - Guard skill 0.85x less effective.
+      - HP Recovered from skills and items reduced by 0.85x.
+      - Agility and Dice are increased by 1.2x.
    - Overworld Effects:
       - Far less/worst resource rolls from Resource Nodes.
     - Other Effects:
