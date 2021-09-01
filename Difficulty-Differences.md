@@ -41,7 +41,9 @@ Each Gavania game has different difficulty modes. While they mostly effect stats
 
 * Hard Difficulty: (A more difficult way to play the game. Intended for more experienced players.)
     - Battle Effects:
-      - Nerfs to stats (Not known yet)
+      - 0.8x multiplier to MHP.
+      - 0.9x multiplier to STR, INT, END, WIL.
+      - -10% nerf to Evasion Rate, Magic Evasion, Critical Rate.
     - Overworld Effects:
       - Somewhat less/worst resource rolls from Resource Nodes.
     - Other Effects:
