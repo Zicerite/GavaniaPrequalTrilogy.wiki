@@ -61,7 +61,10 @@ Each Gavania game has different difficulty modes. While they mostly effect stats
    - Overworld Effects:
       - Far less/worst resource rolls from Resource Nodes.
     - Other Effects:
-      - Maryhyme gets more skills right away, mainly evasive/defensive ones.
+      - Maryhyme gets more/altered skills right away. List of what she gets below:
+        - Dodge is replaced with Dodge X. This dodge is much faster and gives better advantages.
+        - Counter is replaced with Counter X. This counter is much faster and gives better advantages.
+        - Muscle Rage and Squish Step are learned right away.
       - Starting Equipment is altered.
       - Tier 1 enemy rolls are forbidden.
       - Tier 2 enemy rolls are forbidden.
