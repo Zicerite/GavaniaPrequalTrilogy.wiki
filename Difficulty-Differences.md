@@ -68,3 +68,18 @@ Each Gavania game has different difficulty modes. While they mostly effect stats
       - Starting Equipment is altered.
       - Tier 1 enemy rolls are forbidden.
       - Tier 2 enemy rolls are forbidden.
+
+* Introvert Difficulty: (Maryhyme doesn't need friends)
+    - Battle Effects:
+      - 1.5x multiplier to MHP, STR, INT, END, WIL.
+      - +10% buff to Hit Rate.
+      - 0.8x cost to all MP costing skills.
+      - Guard skill 1.2x more effective.
+      - Natural Hp Regen: +2%
+      - Natural Mp Regen: +2%
+      - 1.15x Xp Boost.
+      - Maryhyme is able to attack Twice.
+   - Overworld Effects:
+      - Unknown atm.
+    - Other Effects:
+      - Maryhyme is the ONLY party member allowed to be active EXCEPT for when a quest or story related situation calls for it.
