@@ -6,8 +6,8 @@ These are various status effects that appear in various Gavania games. If a stat
 
 * Global Effects: (Effects all allies AND enemies)
     - Effects:
-      - Natural Hp Regen: +1.2%
-      - Natural Mp Regen: +2.5%
+      - Natural Hp Regen: +0.4%
+      - Natural Mp Regen: +3%
 
 * Down: (When you are at 0 Hp)
     - Effects:
