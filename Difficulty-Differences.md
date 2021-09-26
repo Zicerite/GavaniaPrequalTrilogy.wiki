@@ -56,6 +56,7 @@ Each Gavania game has different difficulty modes. While they mostly effect stats
       - -20% nerf to Evasion Rate, Magic Evasion, Critical Rate.
       - 1.1x cost to all MP costing skills.
       - Guard skill 0.85x less effective.
+      - 1.15x Boost to EXP
       - HP Recovered from skills and items reduced by 0.85x.
       - Agility and Dice are increased by 1.2x.
    - Overworld Effects:
