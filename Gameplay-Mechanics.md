@@ -1,5 +1,5 @@
 
-# Gavania Series Gathering Mechanics
+# Gathering Mechanics
 
 **THIS IS A WORK IN PROGRESS!!!**
 
