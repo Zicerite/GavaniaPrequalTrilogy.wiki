@@ -8,7 +8,6 @@ Blank
 
 ## Gavania Prequel Trilogy:
 
-
 ### Mages of Gavania:
 
-*Blank
+Mages of Gavania is the only game that has the full mechanics of Gathering, while the other 2 games do stuff differently.
