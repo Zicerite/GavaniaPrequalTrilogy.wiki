@@ -11,12 +11,10 @@
 
 Mages of Gavania is the only game that has the full mechanics of Gathering, while the other 2 games do stuff differently.
 
-Gathering Mechanics Breakdown.
-
 WARNING: May contain advanced headaches, if you aren't big brain later down the wiki.
 
 Gathering is a mechanic in the trilogy, and all types of gathering
-	(Mining, Logging, Fishing, etc) are all based on the Gathering social stat.
+	(Mining, Logging, Fishing, etc.) are all based on the Gathering social stat.
 
 Resources can be gathered from Resource Nodes. This can be anything from fishing spots,
 piles of rock to mine into, or trees to chop down. These resource nodes are reset every in-game day.
@@ -25,7 +23,7 @@ The higher your Gathering level, the more resources that can be gathered from
 the same gathering node, and the more different types of resources that can be found
 from the same gathering nodes, as well as being able to harvest higher leveled Resource Nodes.
 
-On interacting with a Gathering Node, distint sound effects play for about 2.5 seconds before the
+On interacting with a Gathering Node, distinct sound effects play for about 2.5 seconds before the
 Resource Node breaks, and the resources from it are gathered. When the Resource Node breaks,
 the game rolls for what resource pool to take from based on Gathering Level,
 Protag's Dice Stat, and Karma Social stat level. After this is done, Gathering XP is gained.
@@ -40,11 +38,11 @@ Going from level 1 to level 2 requires 6 xp, going from level 2 to level 3 requi
 1 -> 2 = 6 XP Required,
 2 -> 3 = 12 XP Required,
 3 -> 4 = 18 XP Required,
-4 -> 5 = 24 XP Required, etc
+4 -> 5 = 24 XP Required, etc.
 
 Gathering Social Stat has no upper limit cap to level.
 
-Gathering Nodes have seperate Pools to draw from, based on the roll number given.
+Gathering Nodes have separate Pools to draw from, based on the roll number given.
 Each Resource Node type has their own pool. For example, Stone Pile has a completely different
 pool of items to roll compared to an Iron Ore Pile or a Tree or a Fishing Spot.
 The amount of pools varies per node, with each having a cap to where having a high enough gathering roll
@@ -99,14 +97,14 @@ Gathering Nodes:
 * 	XP Gained: 2
 * 	Pools: ???
 * 	Potential Resources: Stone, Iron Ore, Raw Generic Gemstone, Terra Crystal
-* 	Locations: All rocky areas. (Tallside Mountain, Any Cave, etc)
+* 	Locations: All rocky areas. (Tallside Mountain, Any Cave, etc.)
 
 ** Iron Vein:
 * 	Min Gathering Level Req: 1
 * 	XP Gained: 3
 * 	Pools: ???
 * 	Potential Resources: Stone, Iron Ore, Raw Generic Gemstone, Terra Crystal, Metallic Crystal
-* 	Locations: Most rocky areas. (Tallside Mountain, Most Cave, etc)
+* 	Locations: Most rocky areas. (Tallside Mountain, Most Cave, etc.)
 
 ** Mossy Stone Pile:
 * 	Min Gathering Level Req: 1
