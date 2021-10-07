@@ -86,7 +86,7 @@ From here, if for whatever reason GatheringNumb calculates below 0, it will be s
 -Karma Bonus, divided by the hard coded variable; of which is 10. Basically add 10% of the Karma Level.
 	(GatheringKarmaBonus / GatheringKarmaDivideBy)
 
-
+Because of constant fluctuating variables, there is no real examples of your odds are of getting a specific pool. The only thing that is certain is the odds of getting fewer and worst materials is high at low gathering levels, low dice, and low karma... where as the odds of getting more, and better materials are higher with higher gathering levels, higher dice, and higher karma.
 
 Gathering Nodes:
 
