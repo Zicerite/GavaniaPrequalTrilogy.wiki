@@ -35,10 +35,15 @@ will always result in 2 XP, regardless of what loot comes out of it.
 Gathering xp requirement for each level is linear. Base xp requirement is 6, and increases by
 6 on each level up.
 Going from level 1 to level 2 requires 6 xp, going from level 2 to level 3 requires 12 xp, etc.
+
 1 -> 2 = 6 XP Required,
+
 2 -> 3 = 12 XP Required,
+
 3 -> 4 = 18 XP Required,
+
 4 -> 5 = 24 XP Required, etc.
+
 
 Gathering Social Stat has no upper limit cap to level.
 
