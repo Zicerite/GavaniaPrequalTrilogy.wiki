@@ -88,6 +88,8 @@ From here, if for whatever reason GatheringNumb calculates below 0, it will be s
 
 Because of constant fluctuating variables, there is no real examples of your odds are of getting a specific pool. The only thing that is certain is the odds of getting fewer and worst materials is high at low gathering levels, low dice, and low karma... where as the odds of getting more, and better materials are higher with higher gathering levels, higher dice, and higher karma. Instead, the Gathering Nodes list below will show which pool tier is needed to be drawn for the material to be obtained, down to the specific value. To find your min and max roll gathering number, take the formula, plug in your stats with 1 base roll used for your minimum, and 70 base roll for your maximum. 
 
+The Trilogy comes with an app to calculate your roll value.
+
 Gathering Nodes:
 
 ** Tree:
