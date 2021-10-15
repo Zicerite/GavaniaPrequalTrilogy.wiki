@@ -25,7 +25,7 @@ Raw Stat Data (Min / Max):
 * HP: (100 / 2600)
   - Growth Level: 11
   - Level 100+ Growth: 25
-* MP: (90 / 1600)
+* MP: (100 / 2200)
   - Growth Level: 11
   - Level 100+ Growth: 8
 * Strength: (20 / 300)
