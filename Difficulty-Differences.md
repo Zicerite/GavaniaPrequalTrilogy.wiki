@@ -84,3 +84,57 @@ Each Gavania game has different difficulty modes. While they mostly effect stats
       - Unknown atm.
     - Other Effects:
       - Maryhyme is the ONLY party member allowed to be active EXCEPT for when a quest or story related situation calls for it.
+
+### Hunters of Gavania:
+
+* Easy Difficulty: (Easier gameplay)
+    - Allies gain 1.5x to all main stats
+    - Allies gain +20% Hit Rate, Crit Rate, Evasion Rate, Magic Evasion Rate.
+    - All Out Attack deals 2x more damage.
+
+* Normal Difficulty: (Dev Intended)
+    - Nothing Changes.
+
+* Hard Difficulty: (Harder gameplay)
+    - Allies take 1.5x more damage.
+    - Allies Crit Rate reduced by 20%
+    - Allies Evasion Rate reduced by 20%
+    - Allies Magic Evasion Rate reduced by 20%
+
+* Exterminator Difficulty: (For Hardcore gamers)
+    - Allies take 2x more damage.
+    - Allies Crit Rate reduced by 50%
+    - Allies Evasion Rate reduced by 30%
+    - Allies Magic Evasion Rate reduced by 20%
+    - Mahzim starts with a stronger Counter skill.
+    - Mahzim always starts with an Axe with altered stats and skills.
+    - Riley starts with a stronger Reflection skill.
+    - Riley always starts with a Sword with altered stats and skills.
+    - Boss Desperation phases are stronger in some way.
+
+### Dragonica:
+
+* Easy Difficulty: (Easier gameplay)
+    - Quen's Auto-Repair passive is twice as strong.
+    - Quen's 1.5x to all main stats.
+    - Quen gets +20% Hit Rate, Crit Rate, Evasion Rate, Magic Evasion Rate.
+    - Quen heals 100% HP after each battle.
+
+* Normal Difficulty: (Dev Intended)
+    - Nothing changes.
+
+* Hard Difficulty: (Harder gameplay)
+    - Quen's Auto-Repair passive is half as strong.
+    - Quen takes 1.5x more damage.
+    - Quen heals 20% max HP after battle rather than 50%
+    - Enemies have a +20% increase in Hit Rate and a +10% in Crit Rate.
+
+* Defective Difficulty: (Extreme Craziness)
+    - Quen's Auto-Repair passive no longer works.
+    - Quen takes 2x more damage.
+    - Quen no longer heals after each battle.
+    - Enemies have a +100% increase in Hit Rate and a +10% in Crit Rate.
+    - Boss Desperation phases are stronger in some way.
+    - Quen's Psycho Beserker's effects are now twice as strong, even the negative effects.
+    - All of Overdrive's effects are now twice as strong, even the negative effects.
+
