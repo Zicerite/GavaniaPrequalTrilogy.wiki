@@ -116,7 +116,7 @@ Each Gavania game has different difficulty modes. While they mostly effect stats
 
 * Easy Difficulty: (Easier gameplay)
     - Quen's Auto-Repair passive is twice as strong.
-    - Quen's 1.5x to all main stats.
+    - Quen's gets a boost of 1.5x to all main stats.
     - Quen gets +20% Hit Rate, Crit Rate, Evasion Rate, Magic Evasion Rate.
     - Quen heals 100% HP after each battle.
 
@@ -126,14 +126,14 @@ Each Gavania game has different difficulty modes. While they mostly effect stats
 * Hard Difficulty: (Harder gameplay)
     - Quen's Auto-Repair passive is half as strong.
     - Quen takes 1.5x more damage.
-    - Quen heals 20% max HP after battle rather than 50%
+    - Quen heals 15% max HP after battle rather than 33%
     - Enemies have a +20% increase in Hit Rate and a +10% in Crit Rate.
 
 * Defective Difficulty: (Extreme Craziness)
     - Quen's Auto-Repair passive no longer works.
     - Quen takes 2x more damage.
     - Quen no longer heals after each battle.
-    - Enemies have a +100% increase in Hit Rate and a +10% in Crit Rate.
+    - Enemies have a +100% increase in Hit Rate and a +15% in Crit Rate.
     - Boss Desperation phases are stronger in some way.
     - Quen's Psycho Beserker's effects are now twice as strong, even the negative effects.
     - All of Overdrive's effects are now twice as strong, even the negative effects.
