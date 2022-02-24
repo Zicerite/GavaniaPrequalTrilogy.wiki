@@ -28,13 +28,15 @@ These are various status effects that appear in various Gavania games. If a stat
 
 * Burn:
     - Data:
-      - Turns: 2-3
+      - Turns: 2-4
       - State Priority: 50
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Natural Hp Regen: -5%
-      - Agility: 0.8x
+      - Natural Hp Regen: -4%
+      - Strength: 0.85x
+      - Intelligence: 0.85x
+      - Agility: 0.85x
 
 * Frozen:
     - Data:
@@ -50,7 +52,7 @@ These are various status effects that appear in various Gavania games. If a stat
 
 * Paralysis:
     - Data:
-      - Turns: 1-3
+      - Turns: 2-2
       - State Priority: 50
       - Remove by Damage: 0%
       - Restriction: Cannot Move
@@ -71,9 +73,9 @@ These are various status effects that appear in various Gavania games. If a stat
 
 * Stun:
     - Data:
-      - Turns: 1-3
+      - Turns: 1-1
       - State Priority: 55
-      - Remove by Damage: 80%
+      - Remove by Damage: 100%
       - Restriction: Cannot Move
     - Effects:
       - Endurance: 0.5x
@@ -83,13 +85,13 @@ These are various status effects that appear in various Gavania games. If a stat
 
 * Poison:
     - Data:
-      - Turns: 2-4
+      - Turns: 2-3
       - State Priority: 45
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - Natural Hp Regen: -3%
-      - Natural Mp Regen: -6%
+      - Natural Mp Regen: -7%
       - Agility: 0.85x
 
 * Crippled:
@@ -150,7 +152,7 @@ These are various status effects that appear in various Gavania games. If a stat
 
 * Decay:
     - Data:
-      - Turns: 2-5
+      - Turns: 2-4
       - State Priority: 47
       - Remove by Damage: 0%
       - Restriction: None
