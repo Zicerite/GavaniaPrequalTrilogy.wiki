@@ -439,7 +439,7 @@ These are various status effects that appear in various Gavania games. If a stat
       - Intelligence: 1.1x
       - Unleash Chance: +100%
 
-* Overclocked: (Game 3 Exclusive)
+* Overclocked: (Dragonica Exclusive)
     - Data:
       - Turns: Infinite
       - State Priority: 95
