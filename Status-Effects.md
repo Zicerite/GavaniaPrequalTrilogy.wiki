@@ -1,6 +1,6 @@
 # Gavania Series Status Effects
 
-These are various status effects that appear in various Gavania games. If a status has an exclusive game appearance, it will be stated as such.
+These are various status effects that appear in various Gavania games. If a status has an exclusive game appearance, it will be stated as such. If moves are listed with the action called Cannot Move, it means the inflicted can not select any actions until the effect wears off.
 
 ## Gavania Prequel Trilogy:
 
