@@ -8,10 +8,15 @@ Generally, each Gavania game has different weapon types which have a general, bu
 
 ## Gavania Prequel Trilogy:
 
-
 ### Mages of Gavania & Hunters of Gavania:
 
-Both games share the same exact weapon system, with each weapon having different stats, bonus effects, and 2 skills equipped on them.
+Both games share the same exact weapon system, with each weapon having different stats, bonus effects, and 2 skills equipped on them. The general rule of thumb with the weapons of these games is that they have a general consistency with how they are made. For example, all Shields raise Endurance and/or Intelligence, generally Endurance though, and grant a bonus effect of a percent reduction of damage.
+
+> General rule of weapon types:
+* Tomes: 2 spells, always increase Intelligence.
+* temp2
+* temp3
+
 
 ### Dragonica:
 
