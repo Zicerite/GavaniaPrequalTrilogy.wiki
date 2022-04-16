@@ -670,3 +670,59 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Restriction: None
     - Effects:
       - Physical Damage Taken, Magical Damage Taken, Floor Damage Taken: 0x
+
+* Charged Weapons: (Dragonica Exclusive)
+    - Priority: 81
+    - Data:
+      - Turns: Infinite
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Strength and Intelligence: 1.25x
+      - Endurance and Willpower: 0.85x
+
+* Charged Shielding: (Dragonica Exclusive)
+    - Priority: 81
+    - Data:
+      - Turns: Infinite
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Strength and Intelligence: 0.85x
+      - Endurance and Willpower: 1.25x
+
+* Charged Healing: (Dragonica Exclusive)
+    - Priority: 81
+    - Data:
+      - Turns: Infinite
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Strength, Endurance, Intelligence, Willpower, Agility, Dice: 0.88x
+      - Natural Hp Regen: +8%
+      - Natural Mp Regen: +5%
+      - Recovery Effect: 1.15x
+      - Pharmacology: 1.15x
+
+* Charged Mobility: (Dragonica Exclusive)
+    - Priority: 81
+    - Data:
+      - Turns: Infinite
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Agility: 1.35x
+      - Strength, Endurance, Intelligence, Willpower: 0.85x
+      - Evasion Rate, Crit Evasion, Magic Evasion: +20%
+
+* Charged Forevermore: (Dragonica Exclusive)
+    - Priority: 82
+    - Data:
+      - Turns: Infinite
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Strength, Endurance, Intelligence, Willpower, Agility: 1.15x
+      - Dice: 2x
+      - Evasion Rate, Crit Evasion, Magic Evasion: +10%
+      - Physical Damage Taken, Magical Damage Taken, Floor Damage Taken: 2x
