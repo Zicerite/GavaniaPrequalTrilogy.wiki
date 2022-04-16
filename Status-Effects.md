@@ -4,7 +4,7 @@ These are various status effects that appear in various Gavania games. If a stat
 
 Priority of a state more or less labels what is read first, from 100 to 0. 100 priority being always looked at first, with 0 being what's read last.
 
-List is sorted by internal State ID, aside from Global Effects and game specific effects for convenience.
+List is (mostly) sorted by internal State ID, aside from Global Effects and game specific effects for convenience.
 
 ## Gavania Prequel Trilogy:
 
