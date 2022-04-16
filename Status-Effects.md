@@ -313,7 +313,7 @@ List is sorted by internal State ID, aside from Global Effects and game specific
     - Effects:
       - Natural Hp Regen: 4%
 
-* Weak MP Regen:
+* Weak MP Regen: (Unused)
     - Priority: 65
     - Data:
       - Turns: 3-3
@@ -322,7 +322,7 @@ List is sorted by internal State ID, aside from Global Effects and game specific
     - Effects:
       - Natural Mp Regen: 4%
 
-* MP Regen:
+* MP Regen: (Unused)
     - Priority: 65
     - Data:
       - Turns: 3-3
@@ -331,7 +331,7 @@ List is sorted by internal State ID, aside from Global Effects and game specific
     - Effects:
       - Natural Mp Regen: 7%
 
-* Weak Extended MP Regen:
+* Weak Extended MP Regen: (Unused)
     - Priority: 65
     - Data:
       - Turns: 3-3
@@ -368,28 +368,93 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Natural Charge Regen: 4%
 
 * Substitute: (Unused)
+    - Priority: 80
     - Data:
       - Turns: Infinite
-      - State Priority: 80
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - Guards against damage from an ally if the ally has less HP than the user.
 
 * Slowed:
+    - Priority: 70
     - Data:
       - Turns: 3-3
-      - State Priority: 70
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - Agility: 0.7x
-      - Physical Evasion, Critical Evasion, Magic Evasion: -15%
+      - Physical Evasion, Critical Evasion, Magic Evasion: -20%
+
+* Enfeeble:
+    - Priority: 70
+    - Data:
+      - Turns: 2-2
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Strength and Intelligence: 0.75x
+
+* Rigidify:
+    - Priority: 70
+    - Data:
+      - Turns: 2-2
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Endurance and Willpower: 1.25x
+
+* Hapless:
+    - Priority: 70
+    - Data:
+      - Turns: 3-3
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Dice: 0.5x
+      - Hit Rate: -20%
+      - Crit Rate: -20%
+
+* Taunt: (Unused)
+    - Priority: 50
+    - Data:
+      - Turns: ?-?
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Supposed to taunt enemies and draw aggro towards the caster who caused the effect, but the effect is nonfunctional at this time.
+
+* Safeguard: (Unused)
+    - Priority: 98
+    - Data:
+      - Turns: 3-3
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Grants immunity towards all negative statuses. Self-Inflicted included.
+
+* Unfazed: (Unused)
+    - Priority: 98
+    - Data:
+      - Turns: 3-3
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Grants immunity towards all negative stat debuffs. Self-Inflicted included.
+
+* {Element} Reforce : (Unused)
+    - Priority: 37
+    - Data:
+      - Turns: 1-1
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Deals double damage of that element next turn, and increases the attack state rate of that element's corresponding status ailment to 100%. Ie: Pyro Reforce doubles pyro damage, and increases the chance of physical attacks to cause burn by 100%.
 
 * Weak Absorb Barrier:
+    - Priority: 35
     - Data:
       - Turns: Infinite
-      - State Priority: 35
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -398,9 +463,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Barrier's HP's Formula in English: 20% of the max HP of the Caster, and 10% of both the target's Endurance and Willpower stat.
 
 * Basic Absorb Barrier:
+    - Priority: 35
     - Data:
       - Turns: Infinite
-      - State Priority: 35
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -409,9 +474,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Barrier's HP's Formula in English: 30% of the max HP of the Caster, and 10% of both the target's Endurance and Willpower stat.
 
 * Strong Absorb Barrier:
+    - Priority: 35
     - Data:
       - Turns: Infinite
-      - State Priority: 35
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -420,9 +485,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Barrier's HP's Formula in English: 40% of the max HP of the Caster, and 10% of both the target's Endurance and Willpower stat.
 
 * Amazing Absorb Barrier:
+    - Priority: 35
     - Data:
       - Turns: Infinite
-      - State Priority: 35
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -431,9 +496,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Barrier's HP's Formula in English: 50% of the max HP of the Caster, and 10% of both the target's Endurance and Willpower stat.
 
 * Weak Null Barrier:
+    - Priority: 35
     - Data:
       - Turns: Infinite
-      - State Priority: 35
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -441,9 +506,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Nullify Points: 2
 
 * Basic Null Barrier:
+    - Priority: 35
     - Data:
       - Turns: Infinite
-      - State Priority: 35
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -451,9 +516,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Nullify Points: 3
 
 * Strong Null Barrier:
+    - Priority: 35
     - Data:
       - Turns: Infinite
-      - State Priority: 35
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -461,19 +526,38 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Nullify Points: 4
 
 * Amazing Null Barrier:
+    - Priority: 35
     - Data:
       - Turns: Infinite
-      - State Priority: 35
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - Grants a barrier that blocks a certain number of hits, regardless of the attack's damage.
       - Nullify Points: 5
 
+* Go Again: (Unused)
+    - Priority: 27
+    - Data:
+      - Turns: 1-1
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Strike Attack Hit Bonus: +1
+      - Attacking Turns: +100%
+
+* Invincible: (Unused)
+    - Priority: 50
+    - Data:
+      - Turns: 1-1
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Physical Damage Taken, Magical Damage Taken, Floor Damage Taken: 0x
+
 * Rested: (Mages of Gavania Exclusive)
+    - Priority: 99
     - Data:
       - Turns: Infinite
-      - State Priority: 99
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -489,9 +573,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Xp Bonus: 1.15x
 
 * Tired: (Mages of Gavania Exclusive)
+    - Priority: 98
     - Data:
       - Turns: Infinite
-      - State Priority: 98
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -504,9 +588,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Natural Mp Regen: -0.5%
 
 * Very Tired: (Mages of Gavania Exclusive)
+    - Priority: 98
     - Data:
       - Turns: Infinite
-      - State Priority: 98
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -519,9 +603,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Natural Mp Regen: -1%
 
 * Extremely Tired: (Mages of Gavania Exclusive)
+    - Priority: 98
     - Data:
       - Turns: Infinite
-      - State Priority: 98
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -534,9 +618,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Natural Mp Regen: -2%
 
 * Vulnerable: (Hunters of Gavania Exclusive)
+    - Priority: 99
     - Data:
       - Turns: 1-1
-      - State Priority: 99
       - Remove by Damage: 100%
       - Restriction: Cannot Move
     - Effects:
@@ -546,9 +630,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Magic Damage taken: 3x
 
 * Gamer: (Hunters of Gavania Exclusive) (TEMP Name)
+    - Priority: 89
     - Data:
       - Turns: 1-1
-      - State Priority: 89
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -557,9 +641,9 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Unleash Chance: +100%
 
 * Overclocked: (Dragonica Exclusive)
+    - Priority: 95
     - Data:
       - Turns: Infinite
-      - State Priority: 95
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -568,3 +652,21 @@ List is sorted by internal State ID, aside from Global Effects and game specific
       - Intelligence: 1.3x
       - Agility: 1.3x
       - Dice: 1.3x
+
+* System Repair: (Dragonica Exclusive)
+    - Priority: 93
+    - Data:
+      - Turns: 3-3
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Natural Hp Regen: 5%
+
+* Urgent Shielding: (Dragonica Exclusive)
+    - Priority: 98
+    - Data:
+      - Turns: 2-2
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Physical Damage Taken, Magical Damage Taken, Floor Damage Taken: 0x
