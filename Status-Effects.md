@@ -28,7 +28,8 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Priority: 0
     - Effects:
       - Physical Damage Taken, Magic Damage Taken: 0.5x
-      - Critical Evasion: +1000%
+      - Critical Evasion: +30%
+      - Stat Debuff Immunity to: HP, MP, STR, END, INT, WIL, AGI, DCE.
 
 * Dodging:
     - Priority: 25
@@ -68,14 +69,17 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Priority: 50
     - Data:
       - Turns: 2-4
-      - Remove by Damage: 20%
-      - Restriction: Cannot Move
+      - Remove by Damage: 0%
+      - Restriction: None
     - Effects:
       - Natural Hp Regen: -1%
-      - Agility: 0.5x
-      - Physical Evasion, Critical Evasion, Magic Evasion: -100%
+      - Strength: 0.9x
+      - Intelligence: 0.9x
+      - Agility: 0.75x
+      - Physical Evasion, Critical Evasion, Magic Evasion: -20%
       - Pyro Defense: -20%
       - Electro Defense: -20%
+      - Physical, Magical, Floor Damage taken: +15%
 
 * Paralysis:
     - Priority: 50
@@ -85,7 +89,9 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Restriction: Cannot Move
     - Effects:
       - Agility: 0.7x
-      - Physical Evasion, Critical Evasion, Magic Evasion: -100%
+      - Physical Evasion, Magic Evasion: -100%
+      - Critical Evasion: -20%
+      - Counter Rate, Magic Reflection: -100%
 
 * Soaked:
     - Priority: 50
@@ -97,6 +103,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Willpower: 0.85x
       - Agility: 0.85x
       - Electro Defense: -30%
+      - Physical, Magical, Floor Damage taken: +10%
 
 * Stun:
     - Priority: 55
@@ -108,7 +115,8 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Endurance: 0.5x
       - Willpower: 0.5x
       - Agility: 0.5x
-      - Physical Evasion, Critical Evasion, Magic Evasion: -100%
+      - Physical Evasion, Magic Evasion: -100%
+      - Critical Evasion: -20%
 
 * Poison:
     - Priority: 45
@@ -139,7 +147,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Priority: 45
     - Data:
       - Turns: 2-4
-      - Remove by Damage: 25%
+      - Remove by Damage: 33%
       - Restriction: Attack Anyone
     - Effects:
       - Agility: 0.8x
@@ -151,7 +159,8 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Physical Evasion, Critical Evasion, Magic Evasion, Critical Rate, Hit Rate: -50%
+      - Physical Evasion, Magic Evasion, Critical Rate, Hit Rate: -50%
+      - Critical Evasion: -20%
 
 * Deranged:
     - Priority: 47
@@ -160,8 +169,8 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Remove by Damage: 40%
       - Restriction: Attack an Ally
     - Effects:
-      - Strength: 1.25x
-      - Intelligence: 1.25x
+      - Strength: 1.33x
+      - Intelligence: 1.33x
       - Dice: 0.5x
       - Natural Hp Regen: -3%
       - Physical Evasion, Critical Evasion, Magic Evasion, Critical Rate: -20%
@@ -189,11 +198,12 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Dice: 0x
       - Natural Hp Regen: -5%
       - Natural Mp Regen: -5%
+      - Physical, Magical, Floor Damage taken: +20%
 
 * Bleeding:
     - Priority: 40
     - Data:
-      - Turns: 2-8
+      - Turns: 3-7
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
