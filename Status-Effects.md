@@ -226,6 +226,22 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Agility: 0.9x
     - Note: Mainly used on skills to reset progress in a turn.
 
+* Sated:
+    - Priority: 93
+    - Data:
+      - Turns: 3-5
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Strength: 1.1x
+      - Endurance: 1.1x
+      - Intelligence: 1.1x
+      - Willpower: 1.1x
+      - Agility: 1.1x
+      - Dice: 1.1x
+      - Natural Hp Regen: 1%
+      - Natural Mp Regen: 1%
+
 * Auto Revival:
     - Priority: 99
     - Data:
