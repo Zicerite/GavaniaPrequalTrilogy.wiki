@@ -53,6 +53,13 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Counter Rate, Reflection Rate: 200%
       - STR and INT multiplied by 2.5x. (In this context, it is for doubling the damage the countered attack would normally deal.)
 
+* Shattering:
+    - Priority: 27
+    - Effects:
+      - Counter Rate: 200%,
+      - Reflection Rate: 100%
+      - STR multiplied by 3x, INT multiplied by 0.5x. (Much stronger physical counter, much weaker magical reflector.)
+
 * Burn:
     - Priority: 50
     - Data:
