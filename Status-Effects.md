@@ -60,6 +60,22 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Reflection Rate: 100%
       - STR multiplied by 3x, INT multiplied by 0.5x. (Much stronger physical counter, much weaker magical reflector.)
 
+* Counter-Ready:
+    - Priority: 27
+    - Data:
+      - Turns: 2-2
+    - Effects:
+      - Counter Rate: 100%
+      - STR multiplied by 1.5x. (In this context, it is for increasing the damage the countered attack would normally deal.)
+
+* Reflect-Ready:
+    - Priority: 27
+    - Data:
+      - Turns: 2-2
+    - Effects:
+      - Reflection Rate: 100%
+      - Int multiplied by 1.5x. (In this context, it is for increasing the damage the reflected attack would normally deal.)
+
 * Burn:
     - Priority: 50
     - Data:
