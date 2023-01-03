@@ -76,6 +76,13 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Reflection Rate: 100%
       - Int multiplied by 1.5x. (In this context, it is for increasing the damage the reflected attack would normally deal.)
 
+* Clearance:
+    - Priority: 87
+    - Data:
+      - Turns: 2-2
+    - Effects:
+      - MP Cost Rate: 50%
+
 * Burn:
     - Priority: 50
     - Data:
