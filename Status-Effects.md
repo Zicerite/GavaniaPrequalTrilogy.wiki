@@ -91,6 +91,8 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - MP Cost Rate: 75%
       - Bonus Effect: Double Gold Drops.
       - Bonus Effect: Double Item Count Drops.
+    - Overworld:
+      - When the leader (Maryhyme, Mahzim, or Quen) has this status, shops sell their items for a 10% discount.
 
 * Burn:
     - Priority: 50
