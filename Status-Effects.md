@@ -83,6 +83,15 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - MP Cost Rate: 50%
 
+* Savy:
+    - Priority: 86
+    - Data:
+      - Turns: 2-2
+    - Effects:
+      - MP Cost Rate: 75%
+      - Bonus Effect: Double Gold Drops.
+      - Bonus Effect: Double Item Count Drops.
+
 * Burn:
     - Priority: 50
     - Data:
