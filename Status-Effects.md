@@ -612,10 +612,19 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Strike Attack Hit Bonus: +1
       - Attacking Turns: +100%
 
-* Invincible: (Unused)
+* Invincibility: 
     - Priority: 50
     - Data:
       - Turns: 1-1
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Physical Damage Taken, Magical Damage Taken, Floor Damage Taken: 0x
+
+* Invincibility: 
+    - Priority: 50
+    - Data:
+      - Turns: 2-2
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
