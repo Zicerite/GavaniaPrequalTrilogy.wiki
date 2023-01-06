@@ -12,7 +12,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Priority: 20
     - Effects:
       - Natural Hp Regen: +0.4%
-      - Natural Mp Regen: +3%
+      - Natural Mp Regen: +2%
 
 * Down: (When you are at 0 Hp)
     - Priority: 100
