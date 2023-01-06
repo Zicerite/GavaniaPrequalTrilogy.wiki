@@ -509,6 +509,15 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Grants immunity towards all negative stat debuffs. Self-Inflicted included.
 
+* Learning:
+    - Priority: 93
+    - Data:
+      - Turns: 3-3
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - XP Gains +25%
+
 * {Element} Reforce : (Unused)
     - Priority: 37
     - Data:
