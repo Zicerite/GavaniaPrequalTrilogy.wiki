@@ -94,6 +94,19 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Overworld:
       - When the leader (Maryhyme, Mahzim, or Quen) has this status, shops sell their items for a 10% discount.
 
+* Mental Breakdown:
+    - Priority: 91
+    - Data:
+      - Turns: 3-6
+      - Remove by Damage: 25%
+      - Restriction: Attack an Enemy
+    - Effects:
+      - Natural Hp Regen: -2%
+      - Strength: 1.5x
+      - Intelligence: 1.5x
+      - Agility: 1.5x
+      - Auto Battle
+
 * Burn:
     - Priority: 50
     - Data:
