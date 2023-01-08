@@ -102,9 +102,10 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Restriction: Attack an Enemy
     - Effects:
       - Natural Hp Regen: -2%
-      - Strength: 1.5x
-      - Intelligence: 1.5x
+      - Strength: 2x
+      - Intelligence: 2x
       - Agility: 1.5x
+      - Natural HP Regen: -2%
       - Auto Battle
 
 * Burn:
@@ -117,7 +118,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Natural Hp Regen: -4%
       - Strength: 0.85x
       - Intelligence: 0.85x
-      - Agility: 0.85x
+      - Agility: 0.9x
 
 * Frozen:
     - Priority: 50
@@ -155,7 +156,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Endurance: 0.85x
       - Willpower: 0.85x
-      - Agility: 0.85x
+      - Agility: 0.9x
       - Electro Defense: -30%
       - Physical, Magical, Floor Damage taken: +10%
 
@@ -181,7 +182,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Natural Hp Regen: -3%
       - Natural Mp Regen: -7%
-      - Agility: 0.85x
+      - Agility: 0.9x
 
 * Crippled:
     - Priority: 60
@@ -204,7 +205,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Remove by Damage: 33%
       - Restriction: Attack Anyone
     - Effects:
-      - Agility: 0.8x
+      - Agility: 0.85x
 
 * Blinded:
     - Priority: 47
@@ -236,7 +237,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Remove by Damage: 20%
       - Restriction: None
     - Effects:
-      - Agility: 0.2x
+      - Agility: 0.4x
       - Seal Skill Type: Physical
       - Physical Damage taken: 2x
       - Magic Damage taken: 2x
@@ -248,7 +249,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Agility: 0.5x
+      - Agility: 0.75x
       - Dice: 0x
       - Natural Hp Regen: -5%
       - Natural Mp Regen: -5%
