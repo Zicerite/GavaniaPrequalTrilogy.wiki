@@ -430,7 +430,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Natural Charge Regen: 4%
 
-* Charge Regen: (Unused)
+* Charge Regen:
     - Priority: 65
     - Data:
       - Turns: 3-3
