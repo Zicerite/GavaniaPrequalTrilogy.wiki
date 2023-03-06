@@ -39,7 +39,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Countering:
     - Priority: 25
     - Effects:
-      - Counter Rate, Reflection Rate: 100%
+      - Counter Rate, Reflection Rate: 200%
       - STR and INT multiplied by 2x. (In this context, it is for doubling the damage the countered attack would normally deal.)
 
 * Dodging x:
