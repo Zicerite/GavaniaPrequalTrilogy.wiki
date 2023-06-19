@@ -496,17 +496,17 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Hit Rate: -20%
       - Crit Rate: -20%
 
-* Taunt: (Unused)
-    - Priority: 50
+* Taunt: 
+    - Priority: 87
     - Data:
-      - Turns: ?-?
+      - Actions: 2-5
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Supposed to taunt enemies and draw aggro towards the caster who caused the effect, but the effect is nonfunctional at this time.
+      - Disables the use of Status and Unique moves.
 
-* Safeguard: (Unused)
-    - Priority: 98
+* Safeguard:
+    - Priority: 99
     - Data:
       - Turns: 3-3
       - Remove by Damage: 0%
@@ -514,14 +514,23 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Grants immunity towards all negative statuses. Self-Inflicted included.
 
-* Unfazed: (Unused)
-    - Priority: 98
+* Unfazed:
+    - Priority: 99
     - Data:
       - Turns: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - Grants immunity towards all negative stat debuffs. Self-Inflicted included.
+
+* Provoke:
+    - Priority: 88
+    - Data:
+      - Actions: 3-3
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Forced to attack the caster that caused this status.
 
 * Learning:
     - Priority: 93
