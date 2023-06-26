@@ -111,7 +111,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Burn:
     - Priority: 50
     - Data:
-      - Turns: 2-4
+      - Actions: 2-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -151,7 +151,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Soaked:
     - Priority: 50
     - Data:
-      - Turns: 2-3
+      - Actions: 2-4
       - Remove by Damage: 0%
     - Effects:
       - Endurance: 0.85x
@@ -163,7 +163,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Stun:
     - Priority: 55
     - Data:
-      - Turns: 1-1
+      - Actions: 1-1
       - Remove by Damage: 100%
       - Restriction: Cannot Move
     - Effects:
@@ -176,7 +176,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Poison:
     - Priority: 45
     - Data:
-      - Turns: 2-3
+      - Actions: 2-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -187,7 +187,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Crippled:
     - Priority: 60
     - Data:
-      - Turns: 2-3
+      - Turns: 2-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -201,7 +201,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Confused:
     - Priority: 45
     - Data:
-      - Turns: 2-4
+      - Actions: 2-4
       - Remove by Damage: 33%
       - Restriction: Attack Anyone
     - Effects:
@@ -210,7 +210,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Blinded:
     - Priority: 47
     - Data:
-      - Turns: 2-3
+      - Turns: 2-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -220,7 +220,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Deranged:
     - Priority: 47
     - Data:
-      - Turns: 2-3
+      - Actions: 2-3
       - Remove by Damage: 40%
       - Restriction: Attack an Ally
     - Effects:
@@ -233,7 +233,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Crushed:
     - Priority: 47
     - Data:
-      - Turns: 2-3
+      - Turns: 2-4
       - Remove by Damage: 20%
       - Restriction: None
     - Effects:
@@ -245,7 +245,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Decay:
     - Priority: 47
     - Data:
-      - Turns: 2-4
+      - Actions: 2-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -268,6 +268,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Willpower: 0.9x
       - Agility: 0.9x
       - Dice: 0.9x
+      - Crit Evasion: -10%
       - Natural Hp Regen: -1.5%
       - Natural Mp Regen: -2.5%
 
@@ -284,7 +285,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Sated:
     - Priority: 93
     - Data:
-      - Turns: 3-5
+      - Actions: 3-5
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -318,27 +319,29 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Invigorated:
     - Priority: 70
     - Data:
-      - Turns: 2-2
+      - Actions: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - Strength: 1.25x
       - Intelligence: 1.25x
+      - Crit Rate: +10%
 
 * Softened:
     - Priority: 70
     - Data:
-      - Turns: 2-2
+      - Turns: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - Endurance: 0.75x
       - Willpower: 0.75x
+      - Crit Evasion: -10%
 
 * Expedited:
     - Priority: 70
     - Data:
-      - Turns: 3-3
+      - Actions: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -348,7 +351,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Flunky:
     - Priority: 70
     - Data:
-      - Turns: 3-3
+      - Actions: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -358,7 +361,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Enraged:
     - Priority: 52
     - Data:
-      - Turns: 2-5
+      - Actions: 2-5
       - Remove by Damage: 33%
       - Restriction: None
     - Effects:
@@ -403,7 +406,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Natural Mp Regen: 4%
 
-* MP Regen: (Unused)
+* MP Regen:
     - Priority: 65
     - Data:
       - Turns: 3-3
@@ -470,20 +473,22 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Enfeeble:
     - Priority: 70
     - Data:
-      - Turns: 2-2
+      - Turns: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - Strength and Intelligence: 0.75x
+      - Crit Rate: -10%
 
 * Rigidify:
     - Priority: 70
     - Data:
-      - Turns: 2-2
+      - Actions: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - Endurance and Willpower: 1.25x
+      - Crit Evasion: +10%
 
 * Hapless:
     - Priority: 70
@@ -508,7 +513,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Safeguard:
     - Priority: 99
     - Data:
-      - Turns: 3-3
+      - Actions: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -517,7 +522,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Unfazed:
     - Priority: 99
     - Data:
-      - Turns: 3-3
+      - Actions: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -535,20 +540,20 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Learning:
     - Priority: 93
     - Data:
-      - Turns: 3-3
+      - Actions: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
       - XP Gains +25%
 
-* {Element} Reforce : (Unused)
+* {Element} Reforce:
     - Priority: 37
     - Data:
-      - Turns: 1-1
+      - Actions: 2-2
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Deals double damage of that element next turn, and increases the attack state rate of that element's corresponding status ailment to 100%. Ie: Pyro Reforce doubles pyro damage, and increases the chance of physical attacks to cause burn by 100%.
+      - Deals double damage of that element next turn and increases the attack state rate of that element's corresponding status ailment to 100%. Ie: Pyro Reforce doubles pyro damage and increases the chance of typeless attacks to cause burn by 100%.
 
 * Weak Absorb Barrier:
     - Priority: 35
@@ -725,15 +730,16 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Luck: 0.7x
       - Natural Mp Regen: -2%
 
-* Vulnerable: (Hunters of Gavania Exclusive)
+* Vulnerable:
     - Priority: 99
     - Data:
-      - Turns: 1-1
+      - Action: 1-1
       - Remove by Damage: 100%
       - Restriction: Cannot Move
     - Effects:
       - Agility: 0.2x
-      - Physical Evasion, Critical Evasion, Magic Evasion: -100%
+      - Physical Evasion, Magic Evasion: -100%
+      - Critical Evasion: -30%
       - Physical Damage taken: 3x
       - Magic Damage taken: 3x
 
