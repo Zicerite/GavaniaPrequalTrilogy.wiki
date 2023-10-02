@@ -105,7 +105,6 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Strength: 2x
       - Intelligence: 2x
       - Agility: 1.5x
-      - Natural HP Regen: -2%
       - Auto Battle
 
 * Burn:
