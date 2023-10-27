@@ -580,10 +580,10 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Hit Rate, Physical Evasion, Magic Evasion, Crit Evasion: -10%
       - Crit Rate, Counter Chance, Reflection Chance: -10%
       - Guard Effect, Item Bonus, Healing Bonus: -10%
-      - Physical, Magical, and Floor damage taken: -10%
+      - Physical, Magical, and Floor damage taken: +10%
       - Natural HP, MP and CP regeneration: -3%
-      - MP Costs: 1.1x
-      - CP Charge Rate: 0.9x
+      - MP Costs: 1.1x Increased
+      - CP Charge Rate: 0.9x Decreased
 
 * {Element} Reforce:
     - Priority: 37
