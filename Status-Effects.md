@@ -257,7 +257,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Bleeding:
     - Priority: 40
     - Data:
-      - Turns: 3-7
+      - Turns: 3-8
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -284,7 +284,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Sated:
     - Priority: 93
     - Data:
-      - Actions: 3-5
+      - Actions: 4-7
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -318,7 +318,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Invigorated:
     - Priority: 70
     - Data:
-      - Actions: 3-3
+      - Actions: 4-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -340,7 +340,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Expedited:
     - Priority: 70
     - Data:
-      - Actions: 3-3
+      - Actions: 4-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -350,7 +350,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Flunky:
     - Priority: 70
     - Data:
-      - Actions: 3-3
+      - Actions: 4-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -482,7 +482,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Rigidify:
     - Priority: 70
     - Data:
-      - Actions: 3-3
+      - Actions: 4-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -544,6 +544,46 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Restriction: None
     - Effects:
       - XP Gains +25%
+
+* Pressing:
+    - Priority: 75
+    - Data:
+      - Actions: 3-3
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - STR + 15%
+      - INT + 15%
+      - XP Gains +15%
+      - Immunity: Stun, Flinch.
+
+* Investigating:
+    - Priority: 75
+    - Data:
+      - Actions: 4-4
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - AGI + 15%
+      - DCE + 15%
+      - XP Gains +15%
+      - Immunity: Enfeeble, Softened.
+
+* Dark Curse:
+    - Priority: 99
+    - Data:
+      - Actions: Infinite (Until battle end)
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - MHP, MMP, STR, END, INT, WIL, AGI, DCE: -10%
+      - Hit Rate, Physical Evasion, Magic Evasion, Crit Evasion: -10%
+      - Crit Rate, Counter Chance, Reflection Chance: -10%
+      - Guard Effect, Item Bonus, Healing Bonus: -10%
+      - Physical, Magical, and Floor damage taken: -10%
+      - Natural HP, MP and CP regeneration: -3%
+      - MP Costs: 1.1x
+      - CP Charge Rate: 0.9x
 
 * {Element} Reforce:
     - Priority: 37
