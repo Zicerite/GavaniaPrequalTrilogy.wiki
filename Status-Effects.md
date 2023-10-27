@@ -36,7 +36,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Physical Evasion, Critical Evasion, Magic Evasion: 100%
 
-* Countering:
+* Parry All:
     - Priority: 25
     - Effects:
       - Counter Rate, Reflection Rate: 200%
@@ -47,11 +47,11 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Physical Evasion, Critical Evasion, Magic Evasion: 200%
 
-* Countering x:
+* Parry All x:
     - Priority: 26
     - Effects:
       - Counter Rate, Reflection Rate: 200%
-      - STR and INT multiplied by 2.5x. (In this context, it is for doubling the damage the countered attack would normally deal.)
+      - STR and INT multiplied by 2.5x. (In this context, it is for over doubling the damage the countered attack would normally deal.)
 
 * Shattering:
     - Priority: 27
@@ -60,7 +60,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Reflection Rate: 100%
       - STR multiplied by 3x, INT multiplied by 0.5x. (Much stronger physical counter, much weaker magical reflector.)
 
-* Counter-Ready:
+* Parry Physical:
     - Priority: 27
     - Data:
       - Turns: 2-2
@@ -68,7 +68,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Counter Rate: 100%
       - STR multiplied by 1.5x. (In this context, it is for increasing the damage the countered attack would normally deal.)
 
-* Reflect-Ready:
+* Parry Magical:
     - Priority: 27
     - Data:
       - Turns: 2-2
