@@ -585,6 +585,18 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - MP Costs: 1.1x Increased
       - CP Charge Rate: 0.9x Decreased
 
+* Foresight:
+    - Priority: 98
+    - Data:
+      - Actions: 4-4
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Physical Evasion, Magic Evasion: 100%
+      - Critical Evasion: +30%
+      - AGI: +30%
+      - Recovery Time: -20%
+
 * {Element} Reforce:
     - Priority: 37
     - Data:
