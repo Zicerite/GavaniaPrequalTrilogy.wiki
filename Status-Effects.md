@@ -19,7 +19,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Xp Bonus: 0.8x
 
-* Immortal: (Unused)
+* Immortal: (Bosses only)
     - Priority: 0
     - Effects:
       - Immunity to Down State.
@@ -29,7 +29,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Physical Damage Taken, Magic Damage Taken: 0.5x
       - Critical Evasion: +30%
-      - Stat Debuff Immunity to: HP, MP, STR, END, INT, WIL, AGI, DCE.
+      - Stat Debuff Immunity to: MHP, MMP, STR, END, INT, WIL, AGI, DCE.
 
 * Dodging:
     - Priority: 25
