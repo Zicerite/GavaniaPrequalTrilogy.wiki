@@ -781,6 +781,26 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Luck: 0.7x
       - Natural Mp Regen: -2%
 
+* Tainted:
+    - Priority: 99
+    - Data:
+      - Actions: 3-5
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Cannot be granted any stat buffs.
+      - Cannot be granted any non-special positive effects.
+        - Exceptions to the above: 
+          - Formless Shield
+          - Submission
+          - Mental Breakdown
+          - Foresight
+          - Arcsuit
+          - Aero Form
+          - System Repair
+          - Overclocked
+          - Go Again
+
 * Vulnerable:
     - Priority: 99
     - Data:
