@@ -163,12 +163,12 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Priority: 55
     - Data:
       - Actions: 1-1
-      - Remove by Damage: 100%
+      - Remove by Damage: 0%
       - Restriction: Cannot Move
     - Effects:
       - Endurance: 0.5x
       - Willpower: 0.5x
-      - Agility: 0.5x
+      - Agility: 0.8x
       - Physical Evasion, Magic Evasion: -100%
       - Critical Evasion: -20%
 
@@ -200,11 +200,11 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Confused:
     - Priority: 45
     - Data:
-      - Actions: 2-4
-      - Remove by Damage: 33%
+      - Actions: 2-3
+      - Remove by Damage: 0%
       - Restriction: Attack Anyone
     - Effects:
-      - Agility: 0.85x
+      - Agility: 0.9x
 
 * Blinded:
     - Priority: 47
@@ -220,11 +220,12 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Priority: 47
     - Data:
       - Actions: 2-3
-      - Remove by Damage: 40%
+      - Remove by Damage: 0%
       - Restriction: Attack an Ally
     - Effects:
       - Strength: 1.33x
       - Intelligence: 1.33x
+      - Agility: 0.8x
       - Dice: 0.5x
       - Natural Hp Regen: -3%
       - Physical Evasion, Critical Evasion, Magic Evasion, Critical Rate: -20%
@@ -232,11 +233,11 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 * Crushed:
     - Priority: 47
     - Data:
-      - Turns: 2-4
-      - Remove by Damage: 20%
+      - Turns: 1-3
+      - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Agility: 0.4x
+      - Agility: 0.7x
       - Seal Skill Type: Physical
       - Physical Damage taken: 2x
       - Magic Damage taken: 2x
@@ -268,8 +269,9 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Agility: 0.9x
       - Dice: 0.9x
       - Crit Evasion: -10%
-      - Natural Hp Regen: -1.5%
-      - Natural Mp Regen: -2.5%
+      - Natural Hp Regen: -2%
+      - Natural Mp Regen: -4%
+      - Charge Regen: +2%
 
 * Flinch:
     - Priority: 54
@@ -322,8 +324,8 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Strength: 1.25x
-      - Intelligence: 1.25x
+      - Strength: 1.3x
+      - Intelligence: 1.3x
       - Crit Rate: +10%
 
 * Softened:
@@ -333,8 +335,8 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Endurance: 0.75x
-      - Willpower: 0.75x
+      - Endurance: 0.7x
+      - Willpower: 0.7x
       - Crit Evasion: -10%
 
 * Expedited:
@@ -354,20 +356,20 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Dice: 1.5x
-      - Hit Rate, Critical Rate: 20%
+      - Dice: 1.3x
+      - Hit Rate, Critical Rate: 15%
 
 * Enraged:
     - Priority: 52
     - Data:
-      - Actions: 2-5
-      - Remove by Damage: 33%
+      - Actions: 4-4
+      - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Strength: 1.2x
-      - Intelligence: 1.2x
-      - Agility: 1.2x
-      - Physical Evasion, Critical Evasion, Magic Evasion, Critical Rate, Hit Rate: -20%
+      - Strength: 1.3x
+      - Intelligence: 1.3x
+      - Agility: 1.3x
+      - Physical Evasion, Critical Evasion, Magic Evasion, Hit Rate: -20%
 
 * Weak HP Regen:
     - Priority: 65
@@ -476,7 +478,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Strength and Intelligence: 0.75x
+      - Strength and Intelligence: 0.7x
       - Crit Rate: -10%
 
 * Rigidify:
@@ -528,9 +530,9 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Grants immunity towards all negative stat debuffs. Self-Inflicted included.
 
 * Provoke:
-    - Priority: 88
+    - Priority: 11
     - Data:
-      - Actions: 3-3
+      - Actions: 4-4
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
@@ -717,6 +719,15 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Restriction: None
     - Effects:
       - Physical Damage Taken, Magical Damage Taken, Floor Damage Taken: 0x
+
+* Formless Shield:
+    - Priority: 99
+    - Data:
+      - Actions: 5-5
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Typeless Damage, Arcane Damage: 0x
 
 * Rested: (Mages of Gavania Exclusive)
     - Priority: 99
