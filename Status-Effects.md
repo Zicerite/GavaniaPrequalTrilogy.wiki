@@ -60,6 +60,13 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Reflection Rate: 100%
       - STR multiplied by 3x, INT multiplied by 0.5x. (Much stronger physical counter, much weaker magical reflector.)
 
+* Mirror Shattering:
+    - Priority: 27
+    - Effects:
+      - Counter Rate: 100%,
+      - Reflection Rate: 200%
+      - INT multiplied by 3x, STR multiplied by 0.5x. (Much stronger magical reflector, much weaker physical counter.)
+
 * Parry Physical:
     - Priority: 27
     - Data:
