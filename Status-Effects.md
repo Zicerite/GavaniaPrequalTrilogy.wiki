@@ -8,7 +8,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
 
 ## Gavania Prequel Trilogy:
 
-* Global Effects: (Effects all allies AND enemies)
+* Global Effects: (Effects all allies AND enemies) (REMOVED as of ?.?T)
     - Priority: 20
     - Effects:
       - Natural Hp Regen: +0.4%
