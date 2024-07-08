@@ -396,16 +396,16 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Natural Hp Regen: 7%
 
-* Weak Extended HP Regen:
+* Strong HP Regen:
     - Priority: 65
     - Data:
       - Turns: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Natural Hp Regen: 4%
+      - Natural Hp Regen: 10%
 
-* Weak MP Regen: (Unused)
+* Weak MP Regen:
     - Priority: 65
     - Data:
       - Turns: 3-3
@@ -423,16 +423,16 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Natural Mp Regen: 7%
 
-* Weak Extended MP Regen: (Unused)
+* Strong MP Regen:
     - Priority: 65
     - Data:
       - Turns: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Natural Mp Regen: 4%
+      - Natural Mp Regen: 10%
 
-* Weak Charge Regen: (Unused)
+* Weak Charge Regen:
     - Priority: 65
     - Data:
       - Turns: 3-3
@@ -450,14 +450,14 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Natural Charge Regen: 7%
 
-* Weak Extended Charge Regen: (Unused)
+* Charge Regen:
     - Priority: 65
     - Data:
       - Turns: 3-3
       - Remove by Damage: 0%
       - Restriction: None
     - Effects:
-      - Natural Charge Regen: 4%
+      - Natural Charge Regen: 10%
 
 * Substitute: (Unused)
     - Priority: 80
