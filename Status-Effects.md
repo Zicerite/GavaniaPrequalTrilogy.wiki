@@ -545,7 +545,7 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Forced to attack the caster that caused this status.
 
-* Bleeding:
+* Hemorift:
     - Priority: 95
     - Data:
       - Turns: Infinite
