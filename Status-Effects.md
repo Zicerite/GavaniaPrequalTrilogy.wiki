@@ -545,6 +545,24 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
     - Effects:
       - Forced to attack the caster that caused this status.
 
+* Bleeding:
+    - Priority: 95
+    - Data:
+      - Turns: Infinite
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Strength: 0.8x
+      - Endurance: 0.8x
+      - Intelligence: 0.8x
+      - Willpower: 0.8x
+      - Agility: 0.8x
+      - Dice: 0.5x
+      - Crit Evasion: -20%
+      - Natural Hp Regen: -3%
+      - Natural Mp Regen: -5%
+      - Charge Regen: +3%
+
 * Learning:
     - Priority: 93
     - Data:
