@@ -13,6 +13,7 @@ Placeholder
 ## Mages Exclusive:
 
 * Stance: Demolitionist:
+    - Character Exclusive: Voltari
     - Priority: 88
     - Effects:
       - Strength: 1.5x
@@ -20,8 +21,38 @@ Placeholder
       - Endurance: 0.66x
       - Willpower: 0.66x
     - Moves Learned: (Note 1: All are exclusive to this stance)
-      - Placeholder
-      - Placeholder
+      - Inferno Bomb
+      - Icicle Bomb
+      - Volta Bomb
+      - Shrapnel Bomb
+      - Blinding Bomb
+      - Biohazard Super Bomb
+      - Madness Super Bomb
+      - Cluster Mortar
+      - Concussive Charge
+      - Tsar Bomba
+
+* Stance: Guardian:
+    - Character Exclusive: Voltari
+    - Priority: 88
+    - Effects:
+      - Strength: 0.33x
+      - Intelligence: 0.33x
+      - Endurance: 1.5x
+      - Willpower: 1.5x
+      - Guard Bonus: 1.5x
+      - Healing Bonus: 1.5x
+    - Moves Learned: (Note 1: All are exclusive to this stance)
+      - Medicine Bomb
+      - Medicine Super Bomb
+      - Tanker Rally
+      - Umbrella Shield
+      - Riot Shield
+      - Aura Shield
+      - CPR Module
+      - ER Module
+      - Cleansing Bomb
+      - Cleansing Super Bomb
 
 ## Hunters Exclusive:
 
