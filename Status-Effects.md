@@ -262,6 +262,18 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Natural Mp Regen: -5%
       - Physical, Magical, Floor Damage taken: +20%
 
+* Charmed:
+    - Priority: 49
+    - Data:
+      - Actions: 3-5
+      - Remove by Damage: 0%
+      - Restriction: Attack an Ally
+    - Effects:
+      - Strength: 1.2x
+      - Intelligence: 1.2x
+      - Agility: 0.9x
+      - Hit Rate: +20%
+
 * Bleeding:
     - Priority: 40
     - Data:
