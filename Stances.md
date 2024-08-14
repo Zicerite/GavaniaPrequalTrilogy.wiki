@@ -54,6 +54,31 @@ Placeholder
       - Cleansing Bomb
       - Cleansing Super Bomb
 
+* Stance: Guardian:
+    - Character Exclusive: Voltari
+    - Priority: 88
+    - Effects:
+      - Strength: 0.8x
+      - Intelligence: 0.8x
+      - Endurance: 0.8x
+      - Willpower: 0.8x
+      - Agility: 1.3x
+      - Dice: 1.3x
+      - Evasion Rate: +15%
+      - Critical Evasion Rate: +15%
+      - Magic Evasion Rate: +15%
+    - Moves Learned: (Note 1: All are exclusive to this stance)
+      - Raging Module
+      - Defending Module
+      - Speed Module
+      - Dice Module
+      - Weakening Module
+      - Rigged Module
+      - Triple Spray Can
+      - Auxiliary Magic Spray Can
+      - Conductive Spray Can
+      - Scan Foe
+
 ## Hunters Exclusive:
 
 Placeholder
