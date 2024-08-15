@@ -2,6 +2,8 @@
 
 These are various stances that appear in various Gavania games. If a stance has an exclusive game appearance, it will be stated as such. Stances are more or less statuses by nature but only wear off when switching to a different stance, or when battle ends. Stances mainly consist of stat changes along with moves that are given while the stance is active. Sometimes moves are exclusive to stances.
 
+Only a single stance can be active at a time.
+
 Priority of a stance more or less labels what is read first, from 100 to 0. 100 priority being always looked at first, with 0 being what's read last. Nearly all stances are priority 88.
 
 List is (mostly) sorted by internal State ID, aside from Global Effects and game specific effects for convenience.
