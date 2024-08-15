@@ -54,7 +54,7 @@ Placeholder
       - Cleansing Bomb
       - Cleansing Super Bomb
 
-* Stance: Guardian:
+* Stance: Tactician:
     - Character Exclusive: Voltari
     - Priority: 88
     - Effects:
