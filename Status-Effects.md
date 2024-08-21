@@ -262,6 +262,18 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Natural Mp Regen: -5%
       - Physical, Magical, Floor Damage taken: +20%
 
+* Focused:
+    - Priority: 80
+    - Data:
+      - Turns: 3-3
+      - Remove by Damage: 0%
+      - Restriction: None
+    - Effects:
+      - Hit Rate: +10%
+      - Evasion, Crit Evasion, Magical Evasion: +10%
+      - XP Bonus: 1.1x
+      - Immunity: Stun, Confused, Deranged, Charmed, Flinch.
+
 * Charmed:
     - Priority: 49
     - Data:
