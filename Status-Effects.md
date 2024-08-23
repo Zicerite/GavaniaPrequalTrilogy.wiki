@@ -400,7 +400,9 @@ List is (mostly) sorted by internal State ID, aside from Global Effects and game
       - Strength: 1.3x
       - Intelligence: 1.3x
       - Agility: 1.3x
-      - Physical Evasion, Critical Evasion, Magic Evasion, Hit Rate: -20%
+      - Endurance: 0.66x
+      - Willpower: 0.66x
+      - Physical Evasion, Critical Evasion, Magic Evasion.: -20%
 
 * Weak HP Regen:
     - Priority: 65
